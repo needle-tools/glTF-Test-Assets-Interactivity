@@ -1,6 +1,6 @@
 {
   "asset": {
-    "generator": "UnityGltf 2.23.0, Unity 2022.3.62f2, Built-in RP",
+    "generator": "UnityGltf 2.25.1, Unity 2022.3.62f2, Built-in RP",
     "version": "2.0"
   },
   "extensionsUsed": [
@@ -2611,10 +2611,10 @@
               "op": "pointer/get"
             },
             {
-              "op": "variable/get"
+              "op": "math/mul"
             },
             {
-              "op": "math/mul"
+              "op": "variable/get"
             },
             {
               "op": "math/sub"
@@ -2719,89 +2719,6 @@
               "configuration": {
                 "pointer": {
                   "value": [
-                    "/nodes/{nodeRef}/children.length"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    1
-                  ]
-                }
-              },
-              "values": {
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/6"
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    1
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    2
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    3
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    4
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    7
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    8
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
                     "/nodes/{nodeRef}/translation"
                   ]
                 },
@@ -2821,10 +2738,10 @@
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 7,
+                  "node": 0,
                   "socket": "value"
                 },
                 "b": {
@@ -2833,6 +2750,89 @@
                     -1.0,
                     1.0,
                     1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/children.length"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    1
+                  ]
+                }
+              },
+              "values": {
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/6"
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    2
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    4
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    7
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    8
                   ]
                 }
               }
@@ -2861,7 +2861,7 @@
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
                   "node": 9,
@@ -2885,7 +2885,7 @@
                   "socket": "value"
                 },
                 "b": {
-                  "node": 6,
+                  "node": 8,
                   "socket": "value"
                 }
               }
@@ -2932,7 +2932,7 @@
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
                   "node": 14,
@@ -3056,7 +3056,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 41,
+                  "node": 39,
                   "socket": "in"
                 }
               }
@@ -3098,7 +3098,7 @@
               },
               "values": {
                 "nodeRef": {
-                  "node": 4,
+                  "node": 6,
                   "socket": "value"
                 }
               }
@@ -3125,27 +3125,10 @@
               }
             },
             {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 9,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
               "declaration": 5,
               "values": {
                 "a": {
-                  "node": 24,
+                  "node": 10,
                   "socket": "value"
                 }
               }
@@ -3154,30 +3137,13 @@
               "declaration": 6,
               "values": {
                 "a": {
-                  "node": 25,
+                  "node": 24,
                   "socket": "1"
                 },
                 "b": {
                   "type": 2,
                   "value": [
                     -13.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 9,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
                   ]
                 }
               }
@@ -3195,11 +3161,11 @@
               "declaration": 10,
               "values": {
                 "a": {
-                  "node": 6,
+                  "node": 8,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 28,
+                  "node": 26,
                   "socket": "value"
                 }
               }
@@ -3208,20 +3174,20 @@
               "declaration": 11,
               "values": {
                 "a": {
-                  "node": 3,
+                  "node": 5,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 1,
+                  "node": 3,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 30,
+                  "node": 28,
                   "socket": "value"
                 },
                 "b": {
@@ -3236,24 +3202,37 @@
               "declaration": 12,
               "values": {
                 "a": {
-                  "node": 31,
+                  "node": 29,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 31,
+                  "node": 29,
                   "socket": "value"
                 },
                 "c": {
-                  "node": 31,
+                  "node": 29,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 32,
+                  "node": 30,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 5,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 10,
+              "values": {
+                "a": {
+                  "node": 31,
                   "socket": "value"
                 },
                 "b": {
@@ -3263,14 +3242,25 @@
               }
             },
             {
-              "declaration": 10,
+              "declaration": 13
+            },
+            {
+              "declaration": 14,
               "values": {
                 "a": {
-                  "node": 33,
-                  "socket": "value"
+                  "type": 2,
+                  "value": [
+                    -4.0
+                  ]
                 },
                 "b": {
-                  "node": 1,
+                  "type": 2,
+                  "value": [
+                    4.0
+                  ]
+                },
+                "c": {
+                  "node": 33,
                   "socket": "value"
                 }
               }
@@ -3300,34 +3290,10 @@
               }
             },
             {
-              "declaration": 13
-            },
-            {
-              "declaration": 14,
-              "values": {
-                "a": {
-                  "type": 2,
-                  "value": [
-                    -4.0
-                  ]
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    4.0
-                  ]
-                },
-                "c": {
-                  "node": 37,
-                  "socket": "value"
-                }
-              }
-            },
-            {
               "declaration": 12,
               "values": {
                 "a": {
-                  "node": 36,
+                  "node": 34,
                   "socket": "value"
                 },
                 "b": {
@@ -3337,16 +3303,16 @@
                   ]
                 },
                 "c": {
-                  "node": 38,
+                  "node": 36,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 39,
+                  "node": 37,
                   "socket": "value"
                 },
                 "b": {
@@ -3369,33 +3335,16 @@
               },
               "flows": {
                 "true": {
-                  "node": 164,
+                  "node": 154,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 9,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 42,
+                  "node": 10,
                   "socket": "value"
                 },
                 "b": {
@@ -3412,7 +3361,7 @@
               "declaration": 16,
               "values": {
                 "translation": {
-                  "node": 43,
+                  "node": 40,
                   "socket": "value"
                 },
                 "rotation": {
@@ -3445,91 +3394,25 @@
               },
               "flows": {
                 "out": {
-                  "node": 88,
+                  "node": 83,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 5,
               "values": {
                 "a": {
-                  "node": 9,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 13
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "type": 4,
-                  "value": [
-                    1.0,
-                    1.0,
-                    1.0
-                  ]
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    0.5,
-                    0.5,
-                    0.5
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 3,
-              "values": {
-                "a": {
-                  "type": 4,
-                  "value": [
-                    0.0,
-                    0.0,
-                    0.0
-                  ]
-                },
-                "b": {
-                  "node": 48,
+                  "node": 1,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 6,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 6,
+                  "node": 8,
                   "socket": "value"
                 },
                 "b": {
@@ -3556,19 +3439,18 @@
               }
             },
             {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 9,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
+              "declaration": 17,
+              "configuration": {
+                "nodeIndex": {
                   "value": [
-                    -1.0,
-                    1.0,
-                    1.0
+                    5
                   ]
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 251,
+                  "socket": "in"
                 }
               }
             },
@@ -3576,7 +3458,7 @@
               "declaration": 18,
               "flows": {
                 "out": {
-                  "node": 57,
+                  "node": 50,
                   "socket": "in"
                 }
               }
@@ -3585,7 +3467,7 @@
               "declaration": 19,
               "values": {
                 "a": {
-                  "node": 54,
+                  "node": 47,
                   "socket": "timeSinceLastTick"
                 }
               }
@@ -3594,7 +3476,7 @@
               "declaration": 7,
               "values": {
                 "condition": {
-                  "node": 55,
+                  "node": 48,
                   "socket": "value"
                 },
                 "a": {
@@ -3604,7 +3486,7 @@
                   ]
                 },
                 "b": {
-                  "node": 54,
+                  "node": 47,
                   "socket": "timeSinceLastTick"
                 }
               }
@@ -3628,7 +3510,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 58,
+                  "node": 51,
                   "socket": "in"
                 }
               }
@@ -3650,17 +3532,17 @@
                   ]
                 },
                 "endIndex": {
-                  "node": 0,
+                  "node": 2,
                   "socket": "value"
                 }
               },
               "flows": {
                 "loopBody": {
-                  "node": 82,
+                  "node": 77,
                   "socket": "in"
                 },
                 "completed": {
-                  "node": 86,
+                  "node": 81,
                   "socket": "in"
                 }
               }
@@ -3687,7 +3569,7 @@
                   ]
                 },
                 "childIndex": {
-                  "node": 58,
+                  "node": 51,
                   "socket": "index"
                 }
               }
@@ -3708,7 +3590,7 @@
               },
               "values": {
                 "nodeRef": {
-                  "node": 59,
+                  "node": 52,
                   "socket": "value"
                 }
               }
@@ -3717,7 +3599,7 @@
               "declaration": 22,
               "values": {
                 "a": {
-                  "node": 60,
+                  "node": 53,
                   "socket": "value"
                 }
               }
@@ -3726,11 +3608,11 @@
               "declaration": 23,
               "values": {
                 "a": {
-                  "node": 61,
+                  "node": 54,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 44,
+                  "node": 41,
                   "socket": "value"
                 }
               }
@@ -3739,16 +3621,16 @@
               "declaration": 24,
               "values": {
                 "a": {
-                  "node": 62,
+                  "node": 55,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 63,
+                  "node": 56,
                   "socket": "translation"
                 },
                 "b": {
@@ -3765,12 +3647,16 @@
               "declaration": 25,
               "values": {
                 "a": {
-                  "node": 64,
+                  "node": 57,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 48,
-                  "socket": "value"
+                  "type": 4,
+                  "value": [
+                    0.5,
+                    0.5,
+                    0.5
+                  ]
                 }
               }
             },
@@ -3778,20 +3664,24 @@
               "declaration": 26,
               "values": {
                 "a": {
-                  "node": 65,
+                  "node": 58,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 49,
-                  "socket": "value"
+                  "type": 4,
+                  "value": [
+                    -0.5,
+                    -0.5,
+                    -0.5
+                  ]
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 66,
+                  "node": 59,
                   "socket": "value"
                 },
                 "b": {
@@ -3808,7 +3698,7 @@
               "declaration": 16,
               "values": {
                 "translation": {
-                  "node": 67,
+                  "node": 60,
                   "socket": "value"
                 },
                 "rotation": {
@@ -3834,11 +3724,11 @@
               "declaration": 23,
               "values": {
                 "a": {
-                  "node": 60,
+                  "node": 53,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 68,
+                  "node": 61,
                   "socket": "value"
                 }
               }
@@ -3847,16 +3737,16 @@
               "declaration": 24,
               "values": {
                 "a": {
-                  "node": 69,
+                  "node": 62,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 70,
+                  "node": 63,
                   "socket": "translation"
                 },
                 "b": {
@@ -3873,11 +3763,11 @@
               "declaration": 3,
               "values": {
                 "a": {
-                  "node": 27,
+                  "node": 10,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 71,
+                  "node": 64,
                   "socket": "value"
                 }
               }
@@ -3886,7 +3776,7 @@
               "declaration": 4,
               "values": {
                 "a": {
-                  "node": 72,
+                  "node": 65,
                   "socket": "value"
                 }
               }
@@ -3895,28 +3785,45 @@
               "declaration": 12,
               "values": {
                 "a": {
-                  "node": 56,
+                  "node": 49,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 56,
+                  "node": 49,
                   "socket": "value"
                 },
                 "c": {
-                  "node": 56,
+                  "node": 49,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 1,
+                  "type": 4,
+                  "value": [
+                    0.0,
+                    -9.81,
+                    0.0
+                  ]
+                },
+                "b": {
+                  "node": 67,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 3,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 74,
+                  "node": 67,
                   "socket": "value"
                 }
               }
@@ -3925,20 +3832,20 @@
               "declaration": 10,
               "values": {
                 "a": {
-                  "node": 46,
+                  "node": 10,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 75,
+                  "node": 69,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 76,
+                  "node": 70,
                   "socket": "value"
                 },
                 "b": {
@@ -3952,31 +3859,14 @@
               }
             },
             {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "type": 4,
-                  "value": [
-                    0.0,
-                    -9.81,
-                    0.0
-                  ]
-                },
-                "b": {
-                  "node": 74,
-                  "socket": "value"
-                }
-              }
-            },
-            {
               "declaration": 10,
               "values": {
                 "a": {
-                  "node": 78,
+                  "node": 68,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 1,
+                  "node": 3,
                   "socket": "value"
                 }
               }
@@ -3991,7 +3881,37 @@
                   ]
                 },
                 "b": {
-                  "node": 56,
+                  "node": 49,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 12,
+              "values": {
+                "a": {
+                  "node": 73,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 73,
+                  "socket": "value"
+                },
+                "c": {
+                  "node": 73,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 72,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 74,
                   "socket": "value"
                 }
               }
@@ -4000,11 +3920,11 @@
               "declaration": 6,
               "values": {
                 "a": {
-                  "node": 73,
+                  "node": 66,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 5,
+                  "node": 7,
                   "socket": "value"
                 }
               }
@@ -4013,13 +3933,13 @@
               "declaration": 15,
               "values": {
                 "condition": {
-                  "node": 81,
+                  "node": 76,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 83,
+                  "node": 78,
                   "socket": "in"
                 }
               }
@@ -4035,13 +3955,13 @@
               },
               "values": {
                 "7": {
-                  "node": 73,
+                  "node": 66,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 84,
+                  "node": 79,
                   "socket": "in"
                 }
               }
@@ -4057,13 +3977,13 @@
               },
               "values": {
                 "8": {
-                  "node": 71,
+                  "node": 64,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 85,
+                  "node": 80,
                   "socket": "in"
                 }
               }
@@ -4079,7 +3999,7 @@
               },
               "values": {
                 "4": {
-                  "node": 59,
+                  "node": 52,
                   "socket": "value"
                 }
               }
@@ -4088,27 +4008,27 @@
               "declaration": 27,
               "flows": {
                 "sequ000": {
-                  "node": 96,
+                  "node": 92,
                   "socket": "in"
                 },
                 "sequ001": {
-                  "node": 94,
+                  "node": 90,
                   "socket": "in"
                 },
                 "sequ002": {
-                  "node": 127,
-                  "socket": "in"
-                },
-                "sequ003": {
                   "node": 89,
                   "socket": "in"
                 },
+                "sequ003": {
+                  "node": 84,
+                  "socket": "in"
+                },
                 "sequ004": {
-                  "node": 93,
+                  "node": 88,
                   "socket": "in"
                 },
                 "sequ005": {
-                  "node": 87,
+                  "node": 82,
                   "socket": "in"
                 }
               }
@@ -4117,13 +4037,13 @@
               "declaration": 15,
               "values": {
                 "condition": {
-                  "node": 26,
+                  "node": 25,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 88,
+                  "node": 83,
                   "socket": "in"
                 }
               }
@@ -4149,7 +4069,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 92,
+                  "node": 87,
                   "socket": "in"
                 }
               }
@@ -4158,13 +4078,13 @@
               "declaration": 15,
               "values": {
                 "condition": {
-                  "node": 2,
+                  "node": 4,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 90,
+                  "node": 85,
                   "socket": "in"
                 }
               }
@@ -4180,13 +4100,13 @@
               },
               "values": {
                 "1": {
-                  "node": 34,
+                  "node": 32,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 91,
+                  "node": 86,
                   "socket": "in"
                 }
               }
@@ -4217,7 +4137,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 95,
+                  "node": 91,
                   "socket": "in"
                 }
               }
@@ -4238,7 +4158,7 @@
               },
               "values": {
                 "value": {
-                  "node": 40,
+                  "node": 38,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -4265,7 +4185,7 @@
               },
               "values": {
                 "value": {
-                  "node": 77,
+                  "node": 71,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -4273,6 +4193,22 @@
                   "value": [
                     "/nodes/3"
                   ]
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    1
+                  ]
+                }
+              },
+              "values": {
+                "1": {
+                  "node": 75,
+                  "socket": "value"
                 }
               }
             },
@@ -4358,7 +4294,7 @@
               },
               "values": {
                 "value": {
-                  "node": 51,
+                  "node": 44,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -4370,7 +4306,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 97,
+                  "node": 93,
                   "socket": "in"
                 }
               }
@@ -4386,13 +4322,13 @@
               },
               "values": {
                 "3": {
-                  "node": 28,
+                  "node": 26,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 98,
+                  "node": 94,
                   "socket": "in"
                 }
               }
@@ -4413,7 +4349,7 @@
               },
               "values": {
                 "value": {
-                  "node": 50,
+                  "node": 44,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -4425,16 +4361,16 @@
               },
               "flows": {
                 "out": {
-                  "node": 100,
+                  "node": 96,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 29,
+                  "node": 27,
                   "socket": "value"
                 },
                 "b": {
@@ -4463,7 +4399,7 @@
               },
               "values": {
                 "value": {
-                  "node": 99,
+                  "node": 95,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -4478,13 +4414,37 @@
               "declaration": 18,
               "flows": {
                 "out": {
-                  "node": 258,
+                  "node": 98,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 1,
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    27
+                  ]
+                }
+              },
+              "values": {
+                "27": {
+                  "type": 2,
+                  "value": [
+                    1E+07
+                  ]
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 203,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -4494,7 +4454,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -4504,7 +4464,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -4514,7 +4474,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -4524,7 +4484,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -4534,11 +4494,54 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
                     18
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 1,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 4,
+                  "value": [
+                    -1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 16,
+              "values": {
+                "translation": {
+                  "node": 105,
+                  "socket": "value"
+                },
+                "rotation": {
+                  "type": 5,
+                  "value": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "scale": {
+                  "type": 4,
+                  "value": [
+                    1.0,
+                    1.0,
+                    1.0
                   ]
                 }
               }
@@ -4567,10 +4570,10 @@
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 108,
+                  "node": 107,
                   "socket": "value"
                 },
                 "b": {
@@ -4587,11 +4590,11 @@
               "declaration": 3,
               "values": {
                 "a": {
-                  "node": 109,
+                  "node": 108,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 107,
+                  "node": 104,
                   "socket": "value"
                 }
               }
@@ -4600,7 +4603,7 @@
               "declaration": 4,
               "values": {
                 "a": {
-                  "node": 110,
+                  "node": 109,
                   "socket": "value"
                 }
               }
@@ -4632,16 +4635,16 @@
               "declaration": 5,
               "values": {
                 "a": {
-                  "node": 112,
+                  "node": 111,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 113,
+                  "node": 112,
                   "socket": "0"
                 },
                 "b": {
@@ -4656,11 +4659,11 @@
               "declaration": 6,
               "values": {
                 "a": {
-                  "node": 111,
+                  "node": 110,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 114,
+                  "node": 113,
                   "socket": "value"
                 }
               }
@@ -4669,7 +4672,7 @@
               "declaration": 7,
               "values": {
                 "condition": {
-                  "node": 115,
+                  "node": 114,
                   "socket": "value"
                 },
                 "a": {
@@ -4731,7 +4734,7 @@
               },
               "values": {
                 "meshRef": {
-                  "node": 117,
+                  "node": 116,
                   "socket": "value"
                 }
               }
@@ -4752,17 +4755,309 @@
               },
               "values": {
                 "value": {
-                  "node": 116,
+                  "node": 115,
                   "socket": "value"
                 },
                 "materialRef": {
-                  "node": 118,
+                  "node": 117,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 150,
+                  "node": 138,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    5
+                  ]
+                }
+              },
+              "values": {
+                "materialRef": {
+                  "node": 117,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/mesh"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    7
+                  ]
+                }
+              },
+              "values": {
+                "nodeRef": {
+                  "node": 102,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/meshes/{meshRef}/primitives/0/material"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    7
+                  ]
+                }
+              },
+              "values": {
+                "meshRef": {
+                  "node": 120,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 99,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 67,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 5,
+              "values": {
+                "a": {
+                  "node": 108,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 6,
+              "values": {
+                "a": {
+                  "node": 123,
+                  "socket": "1"
+                },
+                "b": {
+                  "type": 2,
+                  "value": [
+                    -13.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 9,
+              "values": {
+                "a": {
+                  "node": 109,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 10,
+              "values": {
+                "a": {
+                  "node": 104,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 125,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 11,
+              "values": {
+                "a": {
+                  "node": 101,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 99,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 127,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 2,
+                  "value": [
+                    -2.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 12,
+              "values": {
+                "a": {
+                  "node": 128,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 128,
+                  "socket": "value"
+                },
+                "c": {
+                  "node": 128,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 129,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 101,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 10,
+              "values": {
+                "a": {
+                  "node": 130,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 99,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 13
+            },
+            {
+              "declaration": 14,
+              "values": {
+                "a": {
+                  "type": 2,
+                  "value": [
+                    -4.0
+                  ]
+                },
+                "b": {
+                  "type": 2,
+                  "value": [
+                    4.0
+                  ]
+                },
+                "c": {
+                  "node": 132,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 13
+            },
+            {
+              "declaration": 14,
+              "values": {
+                "a": {
+                  "type": 2,
+                  "value": [
+                    -4.0
+                  ]
+                },
+                "b": {
+                  "type": 2,
+                  "value": [
+                    4.0
+                  ]
+                },
+                "c": {
+                  "node": 134,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 12,
+              "values": {
+                "a": {
+                  "node": 133,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 2,
+                  "value": [
+                    4.0
+                  ]
+                },
+                "c": {
+                  "node": 135,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 136,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 4,
+                  "value": [
+                    -1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "values": {
+                "condition": {
+                  "node": 114,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "true": {
+                  "node": 163,
                   "socket": "in"
                 }
               }
@@ -4786,155 +5081,16 @@
                   ]
                 },
                 "c": {
-                  "node": 120,
+                  "node": 139,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    5
-                  ]
-                }
-              },
-              "values": {
-                "materialRef": {
-                  "node": 118,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/mesh"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    7
-                  ]
-                }
-              },
-              "values": {
-                "nodeRef": {
-                  "node": 105,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/meshes/{meshRef}/primitives/0/material"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    7
-                  ]
-                }
-              },
-              "values": {
-                "meshRef": {
-                  "node": 123,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 12,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 80,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 80,
-                  "socket": "value"
-                },
-                "c": {
-                  "node": 80,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 79,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 125,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    1
-                  ]
-                }
-              },
-              "values": {
-                "1": {
-                  "node": 126,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 102,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 74,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 7,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 129,
+                  "node": 108,
                   "socket": "value"
                 },
                 "b": {
@@ -4951,7 +5107,7 @@
               "declaration": 16,
               "values": {
                 "translation": {
-                  "node": 130,
+                  "node": 141,
                   "socket": "value"
                 },
                 "rotation": {
@@ -4974,169 +5130,18 @@
               }
             },
             {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 108,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 5,
-              "values": {
-                "a": {
-                  "node": 132,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 6,
-              "values": {
-                "a": {
-                  "node": 133,
-                  "socket": "1"
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    -13.0
-                  ]
-                }
-              }
-            },
-            {
               "declaration": 17,
               "configuration": {
                 "nodeIndex": {
                   "value": [
-                    5
+                    4
                   ]
                 }
               },
               "flows": {
                 "out": {
-                  "node": 287,
+                  "node": 189,
                   "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 108,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 9,
-              "values": {
-                "a": {
-                  "node": 110,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 10,
-              "values": {
-                "a": {
-                  "node": 107,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 137,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 11,
-              "values": {
-                "a": {
-                  "node": 104,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 102,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 139,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    -2.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 12,
-              "values": {
-                "a": {
-                  "node": 140,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 140,
-                  "socket": "value"
-                },
-                "c": {
-                  "node": 140,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 141,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 104,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 10,
-              "values": {
-                "a": {
-                  "node": 142,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 102,
-                  "socket": "value"
                 }
               }
             },
@@ -5165,30 +5170,6 @@
               }
             },
             {
-              "declaration": 13
-            },
-            {
-              "declaration": 14,
-              "values": {
-                "a": {
-                  "type": 2,
-                  "value": [
-                    -4.0
-                  ]
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    4.0
-                  ]
-                },
-                "c": {
-                  "node": 146,
-                  "socket": "value"
-                }
-              }
-            },
-            {
               "declaration": 12,
               "values": {
                 "a": {
@@ -5202,13 +5183,43 @@
                   ]
                 },
                 "c": {
-                  "node": 147,
+                  "node": 140,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 146,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 4,
+                  "value": [
+                    -1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 10,
+              "values": {
+                "a": {
+                  "node": 108,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 122,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
               "values": {
                 "a": {
                   "node": 148,
@@ -5225,229 +5236,53 @@
               }
             },
             {
-              "declaration": 15,
-              "values": {
-                "condition": {
-                  "node": 115,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "true": {
-                  "node": 175,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 2,
+              "declaration": 12,
               "values": {
                 "a": {
-                  "node": 108,
+                  "node": 45,
                   "socket": "value"
                 },
                 "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
+                  "node": 45,
+                  "socket": "value"
+                },
+                "c": {
+                  "node": 45,
+                  "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 150,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 5,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 10,
               "values": {
                 "a": {
                   "node": 151,
                   "socket": "value"
                 },
                 "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
+                  "node": 10,
+                  "socket": "value"
                 }
               }
             },
             {
-              "declaration": 16,
+              "declaration": 1,
               "values": {
-                "translation": {
+                "a": {
                   "node": 152,
-                  "socket": "value"
-                },
-                "rotation": {
-                  "type": 5,
-                  "value": [
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0
-                  ]
-                },
-                "scale": {
-                  "type": 4,
-                  "value": [
-                    1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 17,
-              "configuration": {
-                "nodeIndex": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 201,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 108,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 10,
-              "values": {
-                "a": {
-                  "node": 155,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 128,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 156,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "type": 4,
-                  "value": [
-                    1.0,
-                    1.0,
-                    1.0
-                  ]
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    0.5,
-                    0.5,
-                    0.5
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 3,
-              "values": {
-                "a": {
-                  "type": 4,
-                  "value": [
-                    0.0,
-                    0.0,
-                    0.0
-                  ]
-                },
-                "b": {
-                  "node": 158,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 12,
-              "values": {
-                "a": {
-                  "node": 52,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 52,
-                  "socket": "value"
-                },
-                "c": {
-                  "node": 52,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 160,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 3,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 10,
-              "values": {
-                "a": {
-                  "node": 161,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 53,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 162,
                   "socket": "value"
                 },
                 "b": {
@@ -5476,7 +5311,7 @@
               },
               "values": {
                 "value": {
-                  "node": 163,
+                  "node": 153,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -5491,50 +5326,33 @@
               "declaration": 10,
               "values": {
                 "a": {
-                  "node": 78,
+                  "node": 68,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 102,
+                  "node": 99,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 165,
+                  "node": 155,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 125,
+                  "node": 74,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 107,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 107,
+                  "node": 104,
                   "socket": "value"
                 },
                 "b": {
@@ -5551,11 +5369,11 @@
               "declaration": 3,
               "values": {
                 "a": {
-                  "node": 114,
+                  "node": 113,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 111,
+                  "node": 110,
                   "socket": "value"
                 }
               }
@@ -5564,46 +5382,29 @@
               "declaration": 12,
               "values": {
                 "a": {
-                  "node": 169,
+                  "node": 158,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 169,
+                  "node": 158,
                   "socket": "value"
                 },
                 "c": {
-                  "node": 169,
+                  "node": 158,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 170,
+                  "node": 159,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 104,
+                  "node": 101,
                   "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 108,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
                 }
               }
             },
@@ -5611,20 +5412,20 @@
               "declaration": 10,
               "values": {
                 "a": {
-                  "node": 171,
+                  "node": 160,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 172,
+                  "node": 108,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 173,
+                  "node": 161,
                   "socket": "value"
                 },
                 "b": {
@@ -5653,7 +5454,7 @@
               },
               "values": {
                 "value": {
-                  "node": 174,
+                  "node": 162,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -5668,7 +5469,7 @@
               "declaration": 18,
               "flows": {
                 "out": {
-                  "node": 177,
+                  "node": 165,
                   "socket": "in"
                 }
               }
@@ -5692,7 +5493,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 178,
+                  "node": 166,
                   "socket": "in"
                 }
               }
@@ -5714,17 +5515,17 @@
                   ]
                 },
                 "endIndex": {
-                  "node": 0,
+                  "node": 2,
                   "socket": "value"
                 }
               },
               "flows": {
                 "loopBody": {
-                  "node": 195,
+                  "node": 183,
                   "socket": "in"
                 },
                 "completed": {
-                  "node": 199,
+                  "node": 187,
                   "socket": "in"
                 }
               }
@@ -5751,7 +5552,7 @@
                   ]
                 },
                 "childIndex": {
-                  "node": 178,
+                  "node": 166,
                   "socket": "index"
                 }
               }
@@ -5772,7 +5573,7 @@
               },
               "values": {
                 "nodeRef": {
-                  "node": 179,
+                  "node": 167,
                   "socket": "value"
                 }
               }
@@ -5781,7 +5582,7 @@
               "declaration": 22,
               "values": {
                 "a": {
-                  "node": 180,
+                  "node": 168,
                   "socket": "value"
                 }
               }
@@ -5790,11 +5591,11 @@
               "declaration": 23,
               "values": {
                 "a": {
-                  "node": 181,
+                  "node": 169,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 153,
+                  "node": 142,
                   "socket": "value"
                 }
               }
@@ -5803,16 +5604,16 @@
               "declaration": 24,
               "values": {
                 "a": {
-                  "node": 182,
+                  "node": 170,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 183,
+                  "node": 171,
                   "socket": "translation"
                 },
                 "b": {
@@ -5829,12 +5630,16 @@
               "declaration": 25,
               "values": {
                 "a": {
-                  "node": 184,
+                  "node": 172,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 158,
-                  "socket": "value"
+                  "type": 4,
+                  "value": [
+                    0.5,
+                    0.5,
+                    0.5
+                  ]
                 }
               }
             },
@@ -5842,20 +5647,24 @@
               "declaration": 26,
               "values": {
                 "a": {
-                  "node": 185,
+                  "node": 173,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 159,
-                  "socket": "value"
+                  "type": 4,
+                  "value": [
+                    -0.5,
+                    -0.5,
+                    -0.5
+                  ]
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 186,
+                  "node": 174,
                   "socket": "value"
                 },
                 "b": {
@@ -5872,7 +5681,7 @@
               "declaration": 16,
               "values": {
                 "translation": {
-                  "node": 187,
+                  "node": 175,
                   "socket": "value"
                 },
                 "rotation": {
@@ -5898,11 +5707,11 @@
               "declaration": 23,
               "values": {
                 "a": {
-                  "node": 180,
+                  "node": 168,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 188,
+                  "node": 176,
                   "socket": "value"
                 }
               }
@@ -5911,16 +5720,16 @@
               "declaration": 24,
               "values": {
                 "a": {
-                  "node": 189,
+                  "node": 177,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 190,
+                  "node": 178,
                   "socket": "translation"
                 },
                 "b": {
@@ -5937,11 +5746,11 @@
               "declaration": 3,
               "values": {
                 "a": {
-                  "node": 136,
+                  "node": 108,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 191,
+                  "node": 179,
                   "socket": "value"
                 }
               }
@@ -5950,7 +5759,7 @@
               "declaration": 4,
               "values": {
                 "a": {
-                  "node": 192,
+                  "node": 180,
                   "socket": "value"
                 }
               }
@@ -5959,11 +5768,11 @@
               "declaration": 6,
               "values": {
                 "a": {
-                  "node": 193,
+                  "node": 181,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 106,
+                  "node": 103,
                   "socket": "value"
                 }
               }
@@ -5972,13 +5781,13 @@
               "declaration": 15,
               "values": {
                 "condition": {
-                  "node": 194,
+                  "node": 182,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 196,
+                  "node": 184,
                   "socket": "in"
                 }
               }
@@ -5994,13 +5803,13 @@
               },
               "values": {
                 "17": {
-                  "node": 193,
+                  "node": 181,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 197,
+                  "node": 185,
                   "socket": "in"
                 }
               }
@@ -6016,13 +5825,13 @@
               },
               "values": {
                 "18": {
-                  "node": 191,
+                  "node": 179,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 198,
+                  "node": 186,
                   "socket": "in"
                 }
               }
@@ -6038,7 +5847,7 @@
               },
               "values": {
                 "15": {
-                  "node": 179,
+                  "node": 167,
                   "socket": "value"
                 }
               }
@@ -6047,27 +5856,27 @@
               "declaration": 27,
               "flows": {
                 "sequ000": {
-                  "node": 210,
+                  "node": 198,
                   "socket": "in"
                 },
                 "sequ001": {
-                  "node": 208,
+                  "node": 196,
                   "socket": "in"
                 },
                 "sequ002": {
-                  "node": 207,
+                  "node": 195,
                   "socket": "in"
                 },
                 "sequ003": {
-                  "node": 202,
+                  "node": 190,
                   "socket": "in"
                 },
                 "sequ004": {
-                  "node": 206,
+                  "node": 194,
                   "socket": "in"
                 },
                 "sequ005": {
-                  "node": 200,
+                  "node": 188,
                   "socket": "in"
                 }
               }
@@ -6076,13 +5885,13 @@
               "declaration": 15,
               "values": {
                 "condition": {
-                  "node": 134,
+                  "node": 124,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 201,
+                  "node": 189,
                   "socket": "in"
                 }
               }
@@ -6108,7 +5917,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 205,
+                  "node": 193,
                   "socket": "in"
                 }
               }
@@ -6117,13 +5926,13 @@
               "declaration": 15,
               "values": {
                 "condition": {
-                  "node": 103,
+                  "node": 100,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 203,
+                  "node": 191,
                   "socket": "in"
                 }
               }
@@ -6139,13 +5948,13 @@
               },
               "values": {
                 "12": {
-                  "node": 143,
+                  "node": 131,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 204,
+                  "node": 192,
                   "socket": "in"
                 }
               }
@@ -6166,18 +5975,45 @@
               },
               "values": {
                 "value": {
-                  "node": 122,
+                  "node": 119,
                   "socket": "value"
                 },
                 "materialRef": {
-                  "node": 124,
+                  "node": 121,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 209,
+                  "node": 197,
                   "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/translation"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 137,
+                  "socket": "value"
+                },
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/4"
+                  ]
                 }
               }
             },
@@ -6209,33 +6045,6 @@
               }
             },
             {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/translation"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 157,
-                  "socket": "value"
-                },
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/4"
-                  ]
-                }
-              }
-            },
-            {
               "declaration": 20,
               "configuration": {
                 "variables": {
@@ -6246,7 +6055,7 @@
               },
               "values": {
                 "12": {
-                  "node": 166,
+                  "node": 156,
                   "socket": "value"
                 }
               }
@@ -6262,7 +6071,7 @@
               },
               "values": {
                 "13": {
-                  "node": 115,
+                  "node": 114,
                   "socket": "value"
                 }
               }
@@ -6312,7 +6121,7 @@
                   ]
                 },
                 "materialRef": {
-                  "node": 124,
+                  "node": 121,
                   "socket": "value"
                 }
               }
@@ -6333,7 +6142,7 @@
               },
               "values": {
                 "value": {
-                  "node": 168,
+                  "node": 157,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -6345,7 +6154,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 211,
+                  "node": 199,
                   "socket": "in"
                 }
               }
@@ -6361,13 +6170,13 @@
               },
               "values": {
                 "14": {
-                  "node": 137,
+                  "node": 125,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 212,
+                  "node": 200,
                   "socket": "in"
                 }
               }
@@ -6388,7 +6197,7 @@
               },
               "values": {
                 "value": {
-                  "node": 167,
+                  "node": 157,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -6400,16 +6209,16 @@
               },
               "flows": {
                 "out": {
-                  "node": 214,
+                  "node": 202,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 138,
+                  "node": 126,
                   "socket": "value"
                 },
                 "b": {
@@ -6438,7 +6247,7 @@
               },
               "values": {
                 "value": {
-                  "node": 213,
+                  "node": 201,
                   "socket": "value"
                 },
                 "nodeRef": {
@@ -6450,71 +6259,168 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 21,
               "configuration": {
-                "variable": {
+                "initialIndex": {
                   "value": [
-                    22
+                    0
                   ]
+                }
+              },
+              "values": {
+                "startIndex": {
+                  "type": 1,
+                  "value": [
+                    0
+                  ]
+                },
+                "endIndex": {
+                  "node": 2,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "loopBody": {
+                  "node": 238,
+                  "socket": "in"
+                },
+                "completed": {
+                  "node": 204,
+                  "socket": "in"
                 }
               }
             },
             {
-              "declaration": 10,
+              "declaration": 27,
+              "flows": {
+                "sequ000": {
+                  "node": 244,
+                  "socket": "in"
+                },
+                "sequ001": {
+                  "node": 270,
+                  "socket": "in"
+                },
+                "sequ002": {
+                  "node": 248,
+                  "socket": "in"
+                },
+                "sequ003": {
+                  "node": 226,
+                  "socket": "in"
+                },
+                "sequ004": {
+                  "node": 224,
+                  "socket": "in"
+                },
+                "sequ005": {
+                  "node": 250,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/children/[childIndex]"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    7
+                  ]
+                }
+              },
+              "values": {
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/6"
+                  ]
+                },
+                "childIndex": {
+                  "node": 203,
+                  "socket": "index"
+                }
+              }
+            },
+            {
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/globalMatrix"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    6
+                  ]
+                }
+              },
+              "values": {
+                "nodeRef": {
+                  "node": 205,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 22,
               "values": {
                 "a": {
-                  "node": 78,
+                  "node": 206,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 23,
+              "values": {
+                "a": {
+                  "node": 207,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 215,
+                  "node": 106,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 24,
               "values": {
                 "a": {
-                  "node": 216,
+                  "node": 208,
                   "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 209,
+                  "socket": "translation"
                 },
                 "b": {
-                  "node": 125,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    23
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
-              "configuration": {
-                "variable": {
-                  "value": [
-                    24
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
                   "type": 4,
                   "value": [
-                    1.0,
+                    -1.0,
                     1.0,
                     1.0
                   ]
+                }
+              }
+            },
+            {
+              "declaration": 25,
+              "values": {
+                "a": {
+                  "node": 210,
+                  "socket": "value"
                 },
                 "b": {
                   "type": 4,
@@ -6527,15 +6433,247 @@
               }
             },
             {
-              "declaration": 3,
+              "declaration": 26,
               "values": {
                 "a": {
+                  "node": 211,
+                  "socket": "value"
+                },
+                "b": {
                   "type": 4,
+                  "value": [
+                    -0.5,
+                    -0.5,
+                    -0.5
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 212,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 4,
+                  "value": [
+                    -1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 16,
+              "values": {
+                "translation": {
+                  "node": 213,
+                  "socket": "value"
+                },
+                "rotation": {
+                  "type": 5,
                   "value": [
                     0.0,
                     0.0,
-                    0.0
+                    0.0,
+                    1.0
                   ]
+                },
+                "scale": {
+                  "type": 4,
+                  "value": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 23,
+              "values": {
+                "a": {
+                  "node": 206,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 214,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 24,
+              "values": {
+                "a": {
+                  "node": 215,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 216,
+                  "socket": "translation"
+                },
+                "b": {
+                  "type": 4,
+                  "value": [
+                    -1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 3,
+              "values": {
+                "a": {
+                  "node": 1,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 217,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 4,
+              "values": {
+                "a": {
+                  "node": 218,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    22
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 220,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 67,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 10,
+              "values": {
+                "a": {
+                  "node": 1,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 221,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 222,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 4,
+                  "value": [
+                    -1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/translation"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 223,
+                  "socket": "value"
+                },
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/5"
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    23
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "values": {
+                "condition": {
+                  "node": 225,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "true": {
+                  "node": 233,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "variable": {
+                  "value": [
+                    24
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 11,
+              "values": {
+                "a": {
+                  "node": 227,
+                  "socket": "value"
                 },
                 "b": {
                   "node": 220,
@@ -6545,6 +6683,86 @@
             },
             {
               "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 228,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 2,
+                  "value": [
+                    -2.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 12,
+              "values": {
+                "a": {
+                  "node": 229,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 229,
+                  "socket": "value"
+                },
+                "c": {
+                  "node": 229,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 230,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 227,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 10,
+              "values": {
+                "a": {
+                  "node": 231,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 220,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    22
+                  ]
+                }
+              },
+              "values": {
+                "22": {
+                  "node": 232,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 275,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -6554,7 +6772,28 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/mesh"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    7
+                  ]
+                }
+              },
+              "values": {
+                "nodeRef": {
+                  "node": 234,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -6564,7 +6803,95 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 6,
+              "values": {
+                "a": {
+                  "node": 219,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 236,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "values": {
+                "condition": {
+                  "node": 237,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "true": {
+                  "node": 239,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    27
+                  ]
+                }
+              },
+              "values": {
+                "27": {
+                  "node": 219,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 240,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    28
+                  ]
+                }
+              },
+              "values": {
+                "28": {
+                  "node": 217,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 241,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    25
+                  ]
+                }
+              },
+              "values": {
+                "25": {
+                  "node": 205,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 2,
               "configuration": {
                 "variable": {
                   "value": [
@@ -6574,10 +6901,10 @@
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 224,
+                  "node": 242,
                   "socket": "value"
                 },
                 "b": {
@@ -6591,35 +6918,180 @@
               }
             },
             {
-              "declaration": 2,
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/translation"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 243,
+                  "socket": "value"
+                },
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/31"
+                  ]
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 255,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/meshes/{meshRef}/primitives/0/material"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    7
+                  ]
+                }
+              },
+              "values": {
+                "meshRef": {
+                  "node": 235,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 10,
               "values": {
                 "a": {
-                  "node": 224,
+                  "node": 68,
                   "socket": "value"
                 },
                 "b": {
-                  "type": 4,
+                  "node": 220,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 246,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 74,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
                   "value": [
-                    -1.0,
-                    1.0,
-                    1.0
+                    22
+                  ]
+                }
+              },
+              "values": {
+                "22": {
+                  "node": 247,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 6,
+              "values": {
+                "a": {
+                  "node": 43,
+                  "socket": "1"
+                },
+                "b": {
+                  "type": 2,
+                  "value": [
+                    -13.0
                   ]
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 15,
               "values": {
-                "a": {
-                  "node": 7,
+                "condition": {
+                  "node": 249,
                   "socket": "value"
-                },
-                "b": {
+                }
+              },
+              "flows": {
+                "true": {
+                  "node": 251,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    22
+                  ]
+                }
+              },
+              "values": {
+                "22": {
                   "type": 4,
                   "value": [
-                    -1.0,
+                    0.0,
                     1.0,
-                    1.0
+                    0.0
+                  ]
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 252,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/translation"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 147,
+                  "socket": "value"
+                },
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/5"
                   ]
                 }
               }
@@ -6628,12 +7100,133 @@
               "declaration": 3,
               "values": {
                 "a": {
-                  "node": 227,
+                  "node": 1,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 224,
+                  "node": 242,
                   "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 9,
+              "values": {
+                "a": {
+                  "node": 253,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    24
+                  ]
+                }
+              },
+              "values": {
+                "24": {
+                  "node": 254,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 256,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/translation"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 243,
+                  "socket": "value"
+                },
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/35"
+                  ]
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 259,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 10,
+              "values": {
+                "a": {
+                  "node": 242,
+                  "socket": "value"
+                },
+                "b": {
+                  "node": 254,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 1,
+              "values": {
+                "a": {
+                  "node": 257,
+                  "socket": "value"
+                },
+                "b": {
+                  "type": 4,
+                  "value": [
+                    -1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/translation"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 258,
+                  "socket": "value"
+                },
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/34"
+                  ]
                 }
               }
             },
@@ -6641,7 +7234,7 @@
               "declaration": 4,
               "values": {
                 "a": {
-                  "node": 228,
+                  "node": 253,
                   "socket": "value"
                 }
               }
@@ -6673,16 +7266,16 @@
               "declaration": 5,
               "values": {
                 "a": {
-                  "node": 230,
+                  "node": 261,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 231,
+                  "node": 262,
                   "socket": "0"
                 },
                 "b": {
@@ -6697,11 +7290,11 @@
               "declaration": 3,
               "values": {
                 "a": {
-                  "node": 232,
+                  "node": 263,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 229,
+                  "node": 260,
                   "socket": "value"
                 }
               }
@@ -6710,28 +7303,28 @@
               "declaration": 12,
               "values": {
                 "a": {
-                  "node": 233,
+                  "node": 264,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 233,
+                  "node": 264,
                   "socket": "value"
                 },
                 "c": {
-                  "node": 233,
+                  "node": 264,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 234,
+                  "node": 265,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 219,
+                  "node": 227,
                   "socket": "value"
                 }
               }
@@ -6740,20 +7333,20 @@
               "declaration": 10,
               "values": {
                 "a": {
-                  "node": 235,
+                  "node": 266,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 8,
+                  "node": 1,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 1,
               "values": {
                 "a": {
-                  "node": 236,
+                  "node": 267,
                   "socket": "value"
                 },
                 "b": {
@@ -6770,11 +7363,27 @@
               "declaration": 6,
               "values": {
                 "a": {
-                  "node": 229,
+                  "node": 260,
                   "socket": "value"
                 },
                 "b": {
-                  "node": 232,
+                  "node": 263,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 20,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    23
+                  ]
+                }
+              },
+              "values": {
+                "23": {
+                  "node": 269,
                   "socket": "value"
                 }
               }
@@ -6783,7 +7392,7 @@
               "declaration": 7,
               "values": {
                 "condition": {
-                  "node": 238,
+                  "node": 269,
                   "socket": "value"
                 },
                 "a": {
@@ -6845,1111 +7454,33 @@
               },
               "values": {
                 "meshRef": {
-                  "node": 240,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    5
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 239,
-                  "socket": "value"
-                },
-                "materialRef": {
-                  "node": 241,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 243,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "values": {
-                "condition": {
-                  "node": 238,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "true": {
-                  "node": 250,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 14,
-              "values": {
-                "a": {
-                  "type": 2,
-                  "value": [
-                    -4.0
-                  ]
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    4.0
-                  ]
-                },
-                "c": {
-                  "node": 47,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 12,
-              "values": {
-                "a": {
-                  "node": 244,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    4.0
-                  ]
-                },
-                "c": {
-                  "node": 121,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 245,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    5
-                  ]
-                }
-              },
-              "values": {
-                "materialRef": {
-                  "node": 241,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/mesh"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    7
-                  ]
-                }
-              },
-              "values": {
-                "nodeRef": {
-                  "node": 222,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/meshes/{meshRef}/primitives/0/material"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    7
-                  ]
-                }
-              },
-              "values": {
-                "meshRef": {
-                  "node": 248,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/translation"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 237,
-                  "socket": "value"
-                },
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/5"
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 215,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 74,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 7,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 10,
-              "values": {
-                "a": {
-                  "node": 252,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 251,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 253,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 7,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 5,
-              "values": {
-                "a": {
-                  "node": 255,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 6,
-              "values": {
-                "a": {
-                  "node": 256,
-                  "socket": "1"
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    -13.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    27
-                  ]
-                }
-              },
-              "values": {
-                "27": {
-                  "type": 2,
-                  "value": [
-                    1E+07
-                  ]
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 259,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 21,
-              "configuration": {
-                "initialIndex": {
-                  "value": [
-                    0
-                  ]
-                }
-              },
-              "values": {
-                "startIndex": {
-                  "type": 1,
-                  "value": [
-                    0
-                  ]
-                },
-                "endIndex": {
-                  "node": 0,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "loopBody": {
-                  "node": 283,
-                  "socket": "in"
-                },
-                "completed": {
-                  "node": 260,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 27,
-              "flows": {
-                "sequ000": {
-                  "node": 261,
-                  "socket": "in"
-                },
-                "sequ001": {
-                  "node": 263,
-                  "socket": "in"
-                },
-                "sequ002": {
-                  "node": 276,
-                  "socket": "in"
-                },
-                "sequ003": {
-                  "node": 295,
-                  "socket": "in"
-                },
-                "sequ004": {
-                  "node": 262,
-                  "socket": "in"
-                },
-                "sequ005": {
-                  "node": 278,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/translation"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 225,
-                  "socket": "value"
-                },
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/31"
-                  ]
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 290,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/translation"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 254,
-                  "socket": "value"
-                },
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/5"
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    23
-                  ]
-                }
-              },
-              "values": {
-                "23": {
-                  "node": 238,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/children/[childIndex]"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    7
-                  ]
-                }
-              },
-              "values": {
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/6"
-                  ]
-                },
-                "childIndex": {
-                  "node": 259,
-                  "socket": "index"
-                }
-              }
-            },
-            {
-              "declaration": 0,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/globalMatrix"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    6
-                  ]
-                }
-              },
-              "values": {
-                "nodeRef": {
-                  "node": 264,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 22,
-              "values": {
-                "a": {
-                  "node": 265,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 23,
-              "values": {
-                "a": {
-                  "node": 266,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 131,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 24,
-              "values": {
-                "a": {
-                  "node": 267,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 268,
-                  "socket": "translation"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 25,
-              "values": {
-                "a": {
-                  "node": 269,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 220,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 26,
-              "values": {
-                "a": {
-                  "node": 270,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 221,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 271,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 16,
-              "values": {
-                "translation": {
                   "node": 272,
                   "socket": "value"
-                },
-                "rotation": {
-                  "type": 5,
-                  "value": [
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0
-                  ]
-                },
-                "scale": {
-                  "type": 4,
-                  "value": [
-                    1.0,
-                    1.0,
-                    1.0
-                  ]
                 }
               }
             },
             {
-              "declaration": 23,
-              "values": {
-                "a": {
-                  "node": 265,
-                  "socket": "value"
+              "declaration": 0,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
+                  ]
                 },
-                "b": {
+                "type": {
+                  "value": [
+                    5
+                  ]
+                }
+              },
+              "values": {
+                "materialRef": {
                   "node": 273,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 24,
-              "values": {
-                "a": {
-                  "node": 274,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    22
-                  ]
-                }
-              },
-              "values": {
-                "22": {
-                  "node": 217,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 275,
-                  "socket": "translation"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "values": {
-                "condition": {
-                  "node": 257,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "true": {
-                  "node": 287,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 7,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 3,
-              "values": {
-                "a": {
-                  "node": 279,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 277,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 4,
-              "values": {
-                "a": {
-                  "node": 280,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 6,
-              "values": {
-                "a": {
-                  "node": 281,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 223,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "values": {
-                "condition": {
-                  "node": 282,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "true": {
-                  "node": 284,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    27
-                  ]
-                }
-              },
-              "values": {
-                "27": {
-                  "node": 281,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 285,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    28
-                  ]
-                }
-              },
-              "values": {
-                "28": {
-                  "node": 277,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 286,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    25
-                  ]
-                }
-              },
-              "values": {
-                "25": {
-                  "node": 264,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    22
-                  ]
-                }
-              },
-              "values": {
-                "22": {
-                  "type": 4,
-                  "value": [
-                    0.0,
-                    1.0,
-                    0.0
-                  ]
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 288,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/translation"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 246,
-                  "socket": "value"
-                },
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/5"
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 9,
-              "values": {
-                "a": {
-                  "node": 228,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    24
-                  ]
-                }
-              },
-              "values": {
-                "24": {
-                  "node": 289,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 291,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/translation"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 226,
-                  "socket": "value"
-                },
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/35"
-                  ]
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 294,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 10,
-              "values": {
-                "a": {
-                  "node": 224,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 289,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 292,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 4,
-                  "value": [
-                    -1.0,
-                    1.0,
-                    1.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 8,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/translation"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "node": 293,
-                  "socket": "value"
-                },
-                "nodeRef": {
-                  "type": 7,
-                  "value": [
-                    "/nodes/34"
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "values": {
-                "condition": {
-                  "node": 218,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "true": {
-                  "node": 301,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 11,
-              "values": {
-                "a": {
-                  "node": 219,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 215,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 296,
-                  "socket": "value"
-                },
-                "b": {
-                  "type": 2,
-                  "value": [
-                    -2.0
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 12,
-              "values": {
-                "a": {
-                  "node": 297,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 297,
-                  "socket": "value"
-                },
-                "c": {
-                  "node": 297,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 2,
-              "values": {
-                "a": {
-                  "node": 298,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 219,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 10,
-              "values": {
-                "a": {
-                  "node": 299,
-                  "socket": "value"
-                },
-                "b": {
-                  "node": 215,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 20,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    22
-                  ]
-                }
-              },
-              "values": {
-                "22": {
-                  "node": 300,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 302,
-                  "socket": "in"
-                }
-              }
-            },
-            {
               "declaration": 8,
               "configuration": {
                 "pointer": {
@@ -7965,17 +7496,17 @@
               },
               "values": {
                 "value": {
-                  "node": 247,
+                  "node": 274,
                   "socket": "value"
                 },
                 "materialRef": {
-                  "node": 249,
+                  "node": 245,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 303,
+                  "node": 276,
                   "socket": "in"
                 }
               }
@@ -8025,8 +7556,81 @@
                   ]
                 },
                 "materialRef": {
-                  "node": 249,
+                  "node": 245,
                   "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    5
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 271,
+                  "socket": "value"
+                },
+                "materialRef": {
+                  "node": 273,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 278,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "values": {
+                "condition": {
+                  "node": 269,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "true": {
+                  "node": 279,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 8,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/translation"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "node": 268,
+                  "socket": "value"
+                },
+                "nodeRef": {
+                  "type": 7,
+                  "value": [
+                    "/nodes/5"
+                  ]
                 }
               }
             }

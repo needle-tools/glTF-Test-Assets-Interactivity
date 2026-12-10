@@ -2,11 +2,11 @@
 
 ## Screenshot
 
-![screenshot](screenshot/screenshot.png)
+![screenshot](screenshot/screenshot.jpg)
 
 ## Description
 
-Left Traffic Light: Click on the button to start the sequence. Right Traffic Light: Click on the button to switch to next phase.
+Two road-works traffic lights, each with a sign explaining its button. "Automatic cycle": one click runs red, yellow, green, off by itself; clicks during the cycle are ignored (flow/throttle). "Step by step": every click switches to the next phase.
 
 ## License Information
 

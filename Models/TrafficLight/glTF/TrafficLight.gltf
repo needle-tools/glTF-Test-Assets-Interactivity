@@ -1,6 +1,6 @@
 {
   "asset": {
-    "generator": "UnityGltf 2.23.0, Unity 2022.3.62f2, Built-in RP",
+    "generator": "UnityGltf 2.25.1, Unity 2022.3.62f2, Built-in RP",
     "version": "2.0"
   },
   "extensionsUsed": [
@@ -18,7 +18,8 @@
         2,
         3,
         4,
-        9
+        9,
+        14
       ],
       "name": "TrafficLight"
     }
@@ -351,12 +352,164 @@
       "min": [
         514.0
       ]
+    },
+    {
+      "bufferView": 27,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC3",
+      "max": [
+        -0.71947741508483887,
+        1.1633332967758179,
+        0.51148080825805664
+      ],
+      "min": [
+        -1.8994773626327515,
+        0.0,
+        0.071480840444564819
+      ]
+    },
+    {
+      "bufferView": 28,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC3",
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -0.96728163957595825,
+        -1.0
+      ]
+    },
+    {
+      "bufferView": 29,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC4",
+      "max": [
+        0.98377680778503418,
+        1.0,
+        0.98735922574996948,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -0.30527278780937195,
+        -0.30527278780937195,
+        -1.0
+      ]
+    },
+    {
+      "bufferView": 30,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC2",
+      "max": [
+        0.99727272987365723,
+        0.7451171875
+      ],
+      "min": [
+        0.0027272810693830252,
+        0.0018190741539001465
+      ]
+    },
+    {
+      "bufferView": 31,
+      "componentType": 5123,
+      "count": 4164,
+      "type": "SCALAR",
+      "max": [
+        1255.0
+      ],
+      "min": [
+        0.0
+      ]
+    },
+    {
+      "bufferView": 33,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC3",
+      "max": [
+        1.2485226392745972,
+        1.1633332967758179,
+        0.51147639751434326
+      ],
+      "min": [
+        0.068522721529006958,
+        0.0,
+        0.07147642970085144
+      ]
+    },
+    {
+      "bufferView": 34,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC3",
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -0.96728163957595825,
+        -1.0
+      ]
+    },
+    {
+      "bufferView": 35,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC4",
+      "max": [
+        0.98377680778503418,
+        1.0,
+        0.98735922574996948,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -0.30527278780937195,
+        -0.30527278780937195,
+        -1.0
+      ]
+    },
+    {
+      "bufferView": 36,
+      "componentType": 5126,
+      "count": 1256,
+      "type": "VEC2",
+      "max": [
+        0.99727272987365723,
+        0.7451171875
+      ],
+      "min": [
+        0.0027272810693830252,
+        0.33531516790390015
+      ]
+    },
+    {
+      "bufferView": 37,
+      "componentType": 5123,
+      "count": 4164,
+      "type": "SCALAR",
+      "max": [
+        1255.0
+      ],
+      "min": [
+        0.0
+      ]
     }
   ],
   "buffers": [
     {
       "uri": "TrafficLight.bin",
-      "byteLength": 1700276
+      "byteLength": 2012436
     }
   ],
   "bufferViews": [
@@ -523,6 +676,75 @@
       "byteOffset": 1697396,
       "byteLength": 2880,
       "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1700276,
+      "byteLength": 15072,
+      "byteStride": 12,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1715348,
+      "byteLength": 15072,
+      "byteStride": 12,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1730420,
+      "byteLength": 20096,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1750516,
+      "byteLength": 10048,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1760564,
+      "byteLength": 8328,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1768892,
+      "byteLength": 174928
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1943820,
+      "byteLength": 15072,
+      "byteStride": 12,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1958892,
+      "byteLength": 15072,
+      "byteStride": 12,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1973964,
+      "byteLength": 20096,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1994060,
+      "byteLength": 10048,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2004108,
+      "byteLength": 8328,
+      "target": 34963
     }
   ],
   "cameras": [
@@ -562,6 +784,11 @@
       "mimeType": "image/jpeg",
       "bufferView": 24,
       "name": "lightTexture_2"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "bufferView": 32,
+      "name": "sign_atlas"
     }
   ],
   "materials": [
@@ -725,6 +952,17 @@
         "roughnessFactor": 0.23900002241134644
       },
       "name": "Green 1"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 5
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.550000011920929
+      },
+      "doubleSided": true,
+      "name": "Sign"
     }
   ],
   "meshes": [
@@ -842,21 +1080,51 @@
         }
       ],
       "name": "Trafficlights"
+    },
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 22,
+            "NORMAL": 23,
+            "TANGENT": 24,
+            "TEXCOORD_0": 25
+          },
+          "indices": 26,
+          "material": 9
+        }
+      ],
+      "name": "Sign_AutoCycle"
+    },
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 27,
+            "NORMAL": 28,
+            "TANGENT": 29,
+            "TEXCOORD_0": 30
+          },
+          "indices": 31,
+          "material": 9
+        }
+      ],
+      "name": "Sign_StepByStep"
     }
   ],
   "nodes": [
     {
       "camera": 0,
       "rotation": [
-        0.00833051,
-        -0.979997635,
-        0.00639093062,
-        0.198732108
+        -0.09643361,
+        2.93667949E-06,
+        -2.84520581E-07,
+        0.995339453
       ],
       "translation": [
-        -4.18,
-        2.04,
-        -8.22
+        0.0,
+        3.41,
+        6.26
       ],
       "name": "Main Camera"
     },
@@ -1011,14 +1279,37 @@
         0.0235099774
       ],
       "name": "Trafficlights"
+    },
+    {
+      "children": [
+        15,
+        16
+      ],
+      "name": "TrafficLight_Signs"
+    },
+    {
+      "mesh": 5,
+      "name": "Sign_AutoCycle"
+    },
+    {
+      "mesh": 6,
+      "name": "Sign_StepByStep"
     }
   ],
   "samplers": [
     {
+      "magFilter": 9729,
       "minFilter": 9987
     },
     {
+      "magFilter": 9729,
       "minFilter": 9987
+    },
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 33071,
+      "wrapT": 33071
     }
   ],
   "textures": [
@@ -1046,6 +1337,11 @@
       "sampler": 1,
       "source": 4,
       "name": "lightTexture_2"
+    },
+    {
+      "sampler": 2,
+      "source": 5,
+      "name": "sign_atlas"
     }
   ],
   "extensions": {
@@ -1104,6 +1400,9 @@
               }
             },
             {
+              "op": "flow/throttle"
+            },
+            {
               "op": "pointer/set"
             },
             {
@@ -1156,6 +1455,23 @@
             },
             {
               "declaration": 1,
+              "values": {
+                "duration": {
+                  "type": 2,
+                  "value": [
+                    3.05
+                  ]
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 2,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1187,13 +1503,13 @@
               },
               "flows": {
                 "out": {
-                  "node": 2,
+                  "node": 3,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 3,
               "values": {
                 "duration": {
                   "type": 2,
@@ -1204,13 +1520,13 @@
               },
               "flows": {
                 "done": {
-                  "node": 3,
+                  "node": 4,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1242,13 +1558,13 @@
               },
               "flows": {
                 "out": {
-                  "node": 4,
+                  "node": 5,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1280,13 +1596,13 @@
               },
               "flows": {
                 "out": {
-                  "node": 5,
+                  "node": 6,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 3,
               "values": {
                 "duration": {
                   "type": 2,
@@ -1297,13 +1613,13 @@
               },
               "flows": {
                 "done": {
-                  "node": 6,
+                  "node": 7,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1335,13 +1651,13 @@
               },
               "flows": {
                 "out": {
-                  "node": 7,
+                  "node": 8,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1373,13 +1689,13 @@
               },
               "flows": {
                 "out": {
-                  "node": 8,
+                  "node": 9,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 2,
+              "declaration": 3,
               "values": {
                 "duration": {
                   "type": 2,
@@ -1390,13 +1706,13 @@
               },
               "flows": {
                 "done": {
-                  "node": 9,
+                  "node": 10,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1428,7 +1744,7 @@
               }
             },
             {
-              "declaration": 3,
+              "declaration": 4,
               "configuration": {
                 "variable": {
                   "value": [
@@ -1438,10 +1754,10 @@
               }
             },
             {
-              "declaration": 4,
+              "declaration": 5,
               "values": {
                 "a": {
-                  "node": 10,
+                  "node": 11,
                   "socket": "value"
                 }
               }
@@ -1457,16 +1773,16 @@
               },
               "flows": {
                 "out": {
-                  "node": 20,
+                  "node": 21,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 5,
+              "declaration": 6,
               "values": {
                 "a": {
-                  "node": 11,
+                  "node": 12,
                   "socket": "value"
                 },
                 "b": {
@@ -1484,19 +1800,19 @@
               }
             },
             {
-              "declaration": 6,
+              "declaration": 7,
               "values": {
                 "a": {
-                  "node": 13,
+                  "node": 14,
                   "socket": "value"
                 }
               }
             },
             {
-              "declaration": 7,
+              "declaration": 8,
               "values": {
                 "a": {
-                  "node": 10,
+                  "node": 11,
                   "socket": "value"
                 },
                 "b": {
@@ -1508,10 +1824,10 @@
               }
             },
             {
-              "declaration": 7,
+              "declaration": 8,
               "values": {
                 "a": {
-                  "node": 10,
+                  "node": 11,
                   "socket": "value"
                 },
                 "b": {
@@ -1523,10 +1839,10 @@
               }
             },
             {
-              "declaration": 7,
+              "declaration": 8,
               "values": {
                 "a": {
-                  "node": 10,
+                  "node": 11,
                   "socket": "value"
                 },
                 "b": {
@@ -1538,10 +1854,10 @@
               }
             },
             {
-              "declaration": 7,
+              "declaration": 8,
               "values": {
                 "a": {
-                  "node": 10,
+                  "node": 11,
                   "socket": "value"
                 },
                 "b": {
@@ -1553,10 +1869,10 @@
               }
             },
             {
-              "declaration": 8,
+              "declaration": 9,
               "values": {
                 "a": {
-                  "node": 10,
+                  "node": 11,
                   "socket": "value"
                 },
                 "b": {
@@ -1568,7 +1884,7 @@
               }
             },
             {
-              "declaration": 9,
+              "declaration": 10,
               "configuration": {
                 "variables": {
                   "value": [
@@ -1578,29 +1894,7 @@
               },
               "values": {
                 "0": {
-                  "node": 19,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 21,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 9,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    0
-                  ]
-                }
-              },
-              "values": {
-                "0": {
-                  "node": 14,
+                  "node": 20,
                   "socket": "value"
                 }
               },
@@ -1613,25 +1907,47 @@
             },
             {
               "declaration": 10,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
               "values": {
-                "condition": {
-                  "node": 18,
+                "0": {
+                  "node": 15,
                   "socket": "value"
                 }
               },
               "flows": {
-                "true": {
+                "out": {
                   "node": 23,
-                  "socket": "in"
-                },
-                "false": {
-                  "node": 24,
                   "socket": "in"
                 }
               }
             },
             {
-              "declaration": 9,
+              "declaration": 11,
+              "values": {
+                "condition": {
+                  "node": 19,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "true": {
+                  "node": 24,
+                  "socket": "in"
+                },
+                "false": {
+                  "node": 25,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 10,
               "configuration": {
                 "variables": {
                   "value": [
@@ -1655,14 +1971,14 @@
               }
             },
             {
-              "declaration": 11,
+              "declaration": 12,
               "flows": {
                 "sequ000": {
-                  "node": 25,
+                  "node": 26,
                   "socket": "in"
                 },
                 "sequ001": {
-                  "node": 27,
+                  "node": 28,
                   "socket": "in"
                 },
                 "sequ002": {
@@ -1672,16 +1988,16 @@
               }
             },
             {
-              "declaration": 10,
+              "declaration": 11,
               "values": {
                 "condition": {
-                  "node": 15,
+                  "node": 16,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 26,
+                  "node": 27,
                   "socket": "in"
                 },
                 "false": {
@@ -1691,7 +2007,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1723,16 +2039,16 @@
               }
             },
             {
-              "declaration": 10,
+              "declaration": 11,
               "values": {
                 "condition": {
-                  "node": 16,
+                  "node": 17,
                   "socket": "value"
                 }
               },
               "flows": {
                 "true": {
-                  "node": 28,
+                  "node": 34,
                   "socket": "in"
                 },
                 "false": {
@@ -1742,39 +2058,7 @@
               }
             },
             {
-              "declaration": 1,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    4
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "type": 4,
-                  "value": [
-                    0.9921569,
-                    0.7337824,
-                    0.0,
-                    1.0
-                  ]
-                },
-                "materialRef": {
-                  "type": 5,
-                  "value": [
-                    "/materials/7"
-                  ]
-                }
-              }
-            },
-            {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1806,10 +2090,10 @@
               }
             },
             {
-              "declaration": 10,
+              "declaration": 11,
               "values": {
                 "condition": {
-                  "node": 17,
+                  "node": 18,
                   "socket": "value"
                 }
               },
@@ -1825,7 +2109,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1857,7 +2141,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1889,7 +2173,7 @@
               }
             },
             {
-              "declaration": 1,
+              "declaration": 2,
               "configuration": {
                 "pointer": {
                   "value": [
@@ -1916,6 +2200,38 @@
                   "type": 5,
                   "value": [
                     "/materials/8"
+                  ]
+                }
+              }
+            },
+            {
+              "declaration": 2,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/materials/{materialRef}/pbrMetallicRoughness/baseColorFactor"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    4
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 4,
+                  "value": [
+                    0.9921569,
+                    0.7337824,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "materialRef": {
+                  "type": 5,
+                  "value": [
+                    "/materials/7"
                   ]
                 }
               }

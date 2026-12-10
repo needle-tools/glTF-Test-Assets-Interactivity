@@ -72,7 +72,7 @@
     "label": "Sundial",
     "name": "Sundial",
     "description": "Click on one the spheres to move the sun to it.",
-    "screenshot": "screenshot/screenshot.png",
+    "screenshot": "screenshot/screenshot.jpg",
     "tags": [
       "interactivity",
       "showcase"
@@ -85,8 +85,8 @@
   {
     "label": "Traffic Light",
     "name": "TrafficLight",
-    "screenshot": "screenshot/screenshot.png",
-    "description": "Left Traffic Light: Click on the button to start the sequence. Right Traffic Light: Click on the button to switch to next phase.",
+    "screenshot": "screenshot/screenshot.jpg",
+    "description": "Two road-works traffic lights, each with a sign explaining its button. \"Automatic cycle\": one click runs red, yellow, green, off by itself; clicks during the cycle are ignored (flow/throttle). \"Step by step\": every click switches to the next phase.",
     "tags": [
       "interactivity",
       "showcase"
@@ -126,7 +126,7 @@
   {
     "label": "WhackAMole",
     "name": "WhackAMole",
-    "screenshot": "screenshot/screenshot.png",
+    "screenshot": "screenshot/screenshot.jpg",
     "description": "Click on the moles to get disappear them",
     "tags": [
       "interactivity",
@@ -202,7 +202,7 @@
       "test",
       "performance"
     ],
-  	"variants": {
+    "variants": {
       "glTF": "PerformanceTest.gltf",
       "glTF-Binary": "PerformanceTest.glb"
     }
@@ -233,6 +233,20 @@
     ],
     "variants": {
       "glTF-Binary": "mini-chess.glb"
+    }
+  },
+  {
+    "label": "Tower Defense",
+    "name": "TowerDefense",
+    "screenshot": "screenshot/screenshot.jpg",
+    "description": "Endless tower defense on a grid. Pick a tower card (Arrow 50, Cannon 100, Flame 80 gold), then click a free stone tile to build it. Click a tower to upgrade it (3 levels: arrows shoot faster, cannons hit harder, flames reach further) or sell it for half of what it cost. Goblin runners, Klaus the cactus and armored brutes walk from the portal to the keep; every one that gets through costs lives. Short breaks between waves (SKIP starts the next wave at once, the seconds left are paid out as gold), points for kills and cleared waves. Enemies caught in the flame tower's fire keep burning for a moment.",
+    "tags": [
+      "interactivity",
+      "showcase"
+    ],
+    "variants": {
+      "glTF": "TowerDefense.gltf",
+      "glTF-Binary": "TowerDefense.glb"
     }
   }
 ]

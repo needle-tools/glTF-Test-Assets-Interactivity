@@ -1,6 +1,6 @@
 {
   "asset": {
-    "generator": "UnityGltf 2.23.0, Unity 2022.3.62f2, Built-in RP",
+    "generator": "UnityGltf 2.25.1, Unity 2022.3.62f2, Built-in RP",
     "version": "2.0"
   },
   "extensionsUsed": [
@@ -8,6 +8,7 @@
     "KHR_materials_transmission",
     "KHR_node_visibility",
     "KHR_node_selectability",
+    "KHR_node_hoverability",
     "KHR_interactivity"
   ],
   "scene": 0,
@@ -3431,7 +3432,18 @@
         2.69,
         1.25
       ],
-      "name": "Main Camera"
+      "name": "Main Camera",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
       "rotation": [
@@ -3447,13 +3459,33 @@
       ],
       "name": "Directional Light",
       "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        },
         "KHR_lights_punctual": {
           "light": 0
         }
       }
     },
     {
-      "name": "VisualScripting SceneVariables"
+      "name": "VisualScripting SceneVariables",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
       "translation": [
@@ -3461,7 +3493,18 @@
         1.94861186,
         0.376288
       ],
-      "name": "Events"
+      "name": "Events",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
       "children": [
@@ -3471,10 +3514,32 @@
         8,
         9
       ],
-      "name": "magicBal_01"
+      "name": "magicBal_01",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
-      "name": "CenterBall"
+      "name": "CenterBall",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
       "translation": [
@@ -3482,7 +3547,18 @@
         0.715546548,
         0.09441892
       ],
-      "name": "FortuneReveal"
+      "name": "FortuneReveal",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
       "mesh": 0,
@@ -3490,12 +3566,29 @@
       "extensions": {
         "KHR_node_selectability": {
           "selectable": true
+        },
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
         }
       }
     },
     {
       "mesh": 1,
-      "name": "BallGlass"
+      "name": "BallGlass",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
       "children": [
@@ -3525,7 +3618,18 @@
         0.715546548,
         0.09441892
       ],
-      "name": "Fortunes"
+      "name": "Fortunes",
+      "extensions": {
+        "KHR_node_visibility": {
+          "visible": true
+        },
+        "KHR_node_selectability": {
+          "selectable": true
+        },
+        "KHR_node_hoverability": {
+          "hoverable": true
+        }
+      }
     },
     {
       "mesh": 2,
@@ -3536,6 +3640,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3548,6 +3655,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3560,6 +3670,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3572,6 +3685,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3584,6 +3700,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3596,6 +3715,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3608,6 +3730,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3620,6 +3745,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3632,6 +3760,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3644,6 +3775,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3656,6 +3790,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3668,6 +3805,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3680,6 +3820,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3692,6 +3835,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3704,6 +3850,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3716,6 +3865,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3728,6 +3880,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3740,6 +3895,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3752,6 +3910,9 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     },
@@ -3764,12 +3925,16 @@
         },
         "KHR_node_selectability": {
           "selectable": false
+        },
+        "KHR_node_hoverability": {
+          "hoverable": false
         }
       }
     }
   ],
   "samplers": [
     {
+      "magFilter": 9729,
       "minFilter": 9987
     }
   ],
@@ -3840,190 +4005,190 @@
             },
             {
               "type": 1,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_CurrentIndex",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_CurrentIndex",
               "value": [
                 0
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_ValueToSet"
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_ValueToSet"
             },
             {
               "type": 1,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_Count",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_Count",
               "value": [
                 10
               ]
             },
             {
               "type": 1,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_Capacity",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_Capacity",
               "value": [
                 10
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_0",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_0",
               "value": [
                 "/nodes/19"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_1",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_1",
               "value": [
                 "/nodes/10"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_2",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_2",
               "value": [
                 "/nodes/11"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_3",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_3",
               "value": [
                 "/nodes/12"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_4",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_4",
               "value": [
                 "/nodes/13"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_5",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_5",
               "value": [
                 "/nodes/14"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_6",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_6",
               "value": [
                 "/nodes/15"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_7",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_7",
               "value": [
                 "/nodes/16"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_8",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_8",
               "value": [
                 "/nodes/17"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_350811b8-a1ff-4534-a2c2-f934beb3cd51_9",
+              "name": "VARLIST_81193c5e-8f26-4027-b41d-8381c42ba423_9",
               "value": [
                 "/nodes/18"
               ]
             },
             {
               "type": 1,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_CurrentIndex",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_CurrentIndex",
               "value": [
                 0
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_ValueToSet"
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_ValueToSet"
             },
             {
               "type": 1,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_Count",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_Count",
               "value": [
                 10
               ]
             },
             {
               "type": 1,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_Capacity",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_Capacity",
               "value": [
                 10
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_0",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_0",
               "value": [
                 "/nodes/25"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_1",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_1",
               "value": [
                 "/nodes/20"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_2",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_2",
               "value": [
                 "/nodes/21"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_3",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_3",
               "value": [
                 "/nodes/22"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_4",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_4",
               "value": [
                 "/nodes/23"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_5",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_5",
               "value": [
                 "/nodes/24"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_6",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_6",
               "value": [
                 "/nodes/26"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_7",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_7",
               "value": [
                 "/nodes/27"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_8",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_8",
               "value": [
                 "/nodes/28"
               ]
             },
             {
               "type": 4,
-              "name": "VARLIST_5f947ec9-2b64-422a-9eb4-ca83ddb8681e_9",
+              "name": "VARLIST_0d30cd7d-98b1-4e3f-a967-4848a263a436_9",
               "value": [
                 "/nodes/29"
               ]
@@ -4389,7 +4554,7 @@
                   "socket": "in"
                 },
                 "false": {
-                  "node": 24,
+                  "node": 25,
                   "socket": "in"
                 }
               }
@@ -4402,7 +4567,7 @@
                   "socket": "in"
                 },
                 "sequ001": {
-                  "node": 18,
+                  "node": 17,
                   "socket": "in"
                 },
                 "sequ002": {
@@ -4410,7 +4575,26 @@
                   "socket": "in"
                 },
                 "sequ003": {
-                  "node": 17,
+                  "node": 18,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 12,
+              "values": {
+                "condition": {
+                  "node": 4,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "true": {
+                  "node": 20,
+                  "socket": "in"
+                },
+                "false": {
+                  "node": 28,
                   "socket": "in"
                 }
               }
@@ -4433,25 +4617,6 @@
                 "0": {
                   "node": 2,
                   "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 12,
-              "values": {
-                "condition": {
-                  "node": 4,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "true": {
-                  "node": 20,
-                  "socket": "in"
-                },
-                "false": {
-                  "node": 35,
-                  "socket": "in"
                 }
               }
             },
@@ -4495,7 +4660,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 35,
+                  "node": 28,
                   "socket": "in"
                 }
               }
@@ -4580,6 +4745,39 @@
                   "node": 1,
                   "socket": "value"
                 }
+              },
+              "flows": {
+                "out": {
+                  "node": 24,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_hoverability/hoverable"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    false
+                  ]
+                },
+                "nodeRef": {
+                  "node": 1,
+                  "socket": "value"
+                }
               }
             },
             {
@@ -4599,7 +4797,7 @@
               },
               "flows": {
                 "out": {
-                  "node": 25,
+                  "node": 26,
                   "socket": "in"
                 }
               }
@@ -4614,213 +4812,12 @@
               },
               "flows": {
                 "true": {
-                  "node": 26,
+                  "node": 32,
                   "socket": "in"
                 },
                 "false": {
-                  "node": 27,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 9,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    2
-                  ]
-                }
-              },
-              "values": {
-                "2": {
-                  "type": 1,
-                  "value": [
-                    9
-                  ]
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 27,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 13,
-              "flows": {
-                "sequ000": {
-                  "node": 28,
-                  "socket": "in"
-                },
-                "sequ001": {
-                  "node": 31,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 9,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    31
-                  ]
-                }
-              },
-              "values": {
-                "31": {
-                  "node": 1,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 29,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/extensions/KHR_node_visibility/visible"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    0
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "type": 0,
-                  "value": [
-                    false
-                  ]
-                },
-                "nodeRef": {
-                  "node": 1,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 30,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/extensions/KHR_node_selectability/selectable"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    0
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "type": 0,
-                  "value": [
-                    false
-                  ]
-                },
-                "nodeRef": {
-                  "node": 1,
-                  "socket": "value"
-                }
-              }
-            },
-            {
-              "declaration": 9,
-              "configuration": {
-                "variables": {
-                  "value": [
-                    1
-                  ]
-                }
-              },
-              "values": {
-                "1": {
-                  "node": 3,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
-                  "node": 32,
-                  "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/extensions/KHR_node_visibility/visible"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    0
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "type": 0,
-                  "value": [
-                    true
-                  ]
-                },
-                "nodeRef": {
-                  "node": 3,
-                  "socket": "value"
-                }
-              },
-              "flows": {
-                "out": {
                   "node": 33,
                   "socket": "in"
-                }
-              }
-            },
-            {
-              "declaration": 15,
-              "configuration": {
-                "pointer": {
-                  "value": [
-                    "/nodes/{nodeRef}/extensions/KHR_node_selectability/selectable"
-                  ]
-                },
-                "type": {
-                  "value": [
-                    0
-                  ]
-                }
-              },
-              "values": {
-                "value": {
-                  "type": 0,
-                  "value": [
-                    true
-                  ]
-                },
-                "nodeRef": {
-                  "node": 3,
-                  "socket": "value"
                 }
               }
             },
@@ -4926,13 +4923,13 @@
               },
               "values": {
                 "1": {
-                  "node": 34,
+                  "node": 27,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 36,
+                  "node": 29,
                   "socket": "in"
                 }
               }
@@ -4959,13 +4956,13 @@
                   ]
                 },
                 "nodeRef": {
-                  "node": 34,
+                  "node": 27,
                   "socket": "value"
                 }
               },
               "flows": {
                 "out": {
-                  "node": 37,
+                  "node": 30,
                   "socket": "in"
                 }
               }
@@ -4992,7 +4989,307 @@
                   ]
                 },
                 "nodeRef": {
+                  "node": 27,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 31,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_hoverability/hoverable"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    true
+                  ]
+                },
+                "nodeRef": {
+                  "node": 27,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 9,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    2
+                  ]
+                }
+              },
+              "values": {
+                "2": {
+                  "type": 1,
+                  "value": [
+                    9
+                  ]
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 33,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 13,
+              "flows": {
+                "sequ000": {
                   "node": 34,
+                  "socket": "in"
+                },
+                "sequ001": {
+                  "node": 38,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 9,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    31
+                  ]
+                }
+              },
+              "values": {
+                "31": {
+                  "node": 1,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 35,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_visibility/visible"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    false
+                  ]
+                },
+                "nodeRef": {
+                  "node": 1,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 36,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_selectability/selectable"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    false
+                  ]
+                },
+                "nodeRef": {
+                  "node": 1,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 37,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_hoverability/hoverable"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    false
+                  ]
+                },
+                "nodeRef": {
+                  "node": 1,
+                  "socket": "value"
+                }
+              }
+            },
+            {
+              "declaration": 9,
+              "configuration": {
+                "variables": {
+                  "value": [
+                    1
+                  ]
+                }
+              },
+              "values": {
+                "1": {
+                  "node": 3,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 39,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_visibility/visible"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    true
+                  ]
+                },
+                "nodeRef": {
+                  "node": 3,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 40,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_selectability/selectable"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    true
+                  ]
+                },
+                "nodeRef": {
+                  "node": 3,
+                  "socket": "value"
+                }
+              },
+              "flows": {
+                "out": {
+                  "node": 41,
+                  "socket": "in"
+                }
+              }
+            },
+            {
+              "declaration": 15,
+              "configuration": {
+                "pointer": {
+                  "value": [
+                    "/nodes/{nodeRef}/extensions/KHR_node_hoverability/hoverable"
+                  ]
+                },
+                "type": {
+                  "value": [
+                    0
+                  ]
+                }
+              },
+              "values": {
+                "value": {
+                  "type": 0,
+                  "value": [
+                    true
+                  ]
+                },
+                "nodeRef": {
+                  "node": 3,
                   "socket": "value"
                 }
               }
